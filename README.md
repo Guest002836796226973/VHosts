@@ -3,25 +3,27 @@
   <h1>VHosts</h1>
   <h3>Votre réseau. Votre contrôle. Votre liberté.</h3>
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=white" alt="Android">
+  &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Distribution-gratuite-008080?style=flat-square" alt="Gratuit">
+  &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Petitdoigts-E5B900?style=flat-square" alt="Petitdoigts">
   <p>Protection · Performance · Confidentialité · Indépendance</p>
 </div>
 <hr>
 <h2>Une protection réseau indépendante</h2>
 <p><strong>VHosts</strong> est une application Android de filtrage réseau conçue pour renforcer votre confidentialité, tout en préservant les performances et l’autonomie de votre appareil.</p>
-<table>
+<table align="center" width="100%">
   <tr>
-    <td align="center" width="50%"><img src="assets/shield.svg" width="48" alt=""><h3>Protection réseau</h3><p>Filtrage des connexions réseau.</p></td>
-    <td align="center" width="50%"><img src="assets/lock.svg" width="48" alt=""><h3>Confidentialité</h3><p>Une approche centrée sur la vie privée.</p></td>
+    <td align="center" valign="top" width="50%"><img src="assets/shield.svg" width="48" alt=""><br><br><strong>Protection réseau</strong><br><br>Filtrage des connexions<br>réseau.<br><br></td>
+    <td align="center" valign="top" width="50%"><img src="assets/lock.svg" width="48" alt=""><br><br><strong>Confidentialité</strong><br><br>Une approche centrée sur la vie<br>privée.<br><br></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="assets/filter.svg" width="48" alt=""><h3>Filtrage HOSTS</h3><p>Blocage des domaines indésirables.</p></td>
-    <td align="center" width="50%"><img src="assets/battery.svg" width="48" alt=""><h3>Autonomie</h3><p>Conçu pour limiter la consommation.</p></td>
+    <td align="center" valign="top" width="50%"><img src="assets/filter.svg" width="48" alt=""><br><br><strong>Filtrage HOSTS</strong><br><br>Blocage des domaines<br>indésirables.<br><br></td>
+    <td align="center" valign="top" width="50%"><img src="assets/battery.svg" width="48" alt=""><br><br><strong>Autonomie</strong><br><br>Conçu pour limiter<br>la consommation.<br><br></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="assets/zap.svg" width="48" alt=""><h3>Performance</h3><p>Un fonctionnement léger et fluide.</p></td>
-    <td align="center" width="50%"><img src="assets/globe.svg" width="48" alt=""><h3>Indépendance</h3><p>Distribution directe hors Google Play.</p></td>
+    <td align="center" valign="top" width="50%"><img src="assets/zap.svg" width="48" alt=""><br><br><strong>Performance</strong><br><br>Un fonctionnement léger<br>et fluide.<br><br></td>
+    <td align="center" valign="top" width="50%"><img src="assets/globe.svg" width="48" alt=""><br><br><strong>Indépendance</strong><br><br>Distribution directe hors<br>Google Play.<br><br></td>
   </tr>
 </table>
 <hr>
